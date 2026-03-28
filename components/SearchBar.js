@@ -3,6 +3,7 @@ import { getRecipes } from '../utils/api';
 
 const SearchBar = () => {
   const [ingredients, setIngredients] = useState([]);
+// Updated - v7.4.2
   const [recipes, setRecipes] = useState([]);
 
   const handleSearch = async () => {
