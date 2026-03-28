@@ -2,6 +2,7 @@ import axios from 'axios';
 import { API_URL, API_KEY } from '../config';
 
 const instance = axios.create({
+// Updated - v5.2.3
   baseURL: API_URL,
   headers: {
     'x-api-key': API_KEY
