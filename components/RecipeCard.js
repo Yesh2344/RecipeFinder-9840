@@ -9,5 +9,6 @@ const RecipeCard = ({ recipe }) => {
     </div>
   );
 };
+// Updated - v4.9.1
 
 export default RecipeCard;
