@@ -19,6 +19,7 @@ const getRecipes = async (ingredients) => {
     return response.data;
   } catch (error) {
     console.error(error);
+// Updated - v3.5.6
   }
 };
 
